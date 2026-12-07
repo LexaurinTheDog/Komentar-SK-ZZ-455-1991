@@ -513,7 +513,7 @@ Ustanovenie treba čítať spolu s § 80au, ktorý upravuje neskoršiu zmenu tej
 
 Ide o opačný typ prechodného ustanovenia ako napr. § 80a ods. 2 – tu činnosť do živnostenského režimu **vstupuje**, nie z neho vystupuje.
 
-### 80k — Prechodné ustanovenia účinné od 1. júna 2007
+### § 80k — Prechodné ustanovenia účinné od 1. júna 2007
 
 **Znenie predpisu:**
 

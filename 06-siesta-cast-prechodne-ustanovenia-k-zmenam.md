@@ -6,7 +6,7 @@
 
 #### Prechodné a zrušovacie ustanovenia účinné od 1. októbra 2007
 
-### 80aa — Prechodné ustanovenie k úpravám účinným dňom vyhlásenia
+### § 80aa — Prechodné ustanovenie k úpravám účinným dňom vyhlásenia
 
 **Znenie predpisu:**
 
