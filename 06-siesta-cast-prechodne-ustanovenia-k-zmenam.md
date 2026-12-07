@@ -217,7 +217,7 @@ Zmena k 1. júlu 2023 mohla zmeniť vymedzenie alebo podmienky týchto činnost�
 
 **Výklad:**
 
-Prechodné ustanovenie k úpravám účinným od **15. júla 2024** stanovuje, že živnostenské oprávnenie na činnosť, ktorá svojím obsahom spĺňa znaky **poskytovania služieb pilota, inštruktora alebo examinátora v oblasti civilného letectva**, vydané podľa zákona v znení účinnom do 14. júla 2024, **zaniká 31. decembra 2024**.
+Ustanovenie, ktoré sa viaže na úpravy účinné od **15. júla 2024**, stanovuje, že živnostenské oprávnenie na činnosť, ktorá svojím obsahom spĺňa znaky **poskytovania služieb pilota, inštruktora alebo examinátora v oblasti civilného letectva**, vydané podľa zákona v znení účinnom do 14. júla 2024, **zaniká 31. decembra 2024**.
 
 Ustanovenie súvisí s § 3 ods. 2 písm. u), podľa ktorého živnosťou nie je letecká doprava, letecké práce, činnosť výcvikovej organizácie a ďalšie činnosti v civilnom letectve podľa leteckého zákona uvedeného v poznámke. Služby pilota, inštruktora a examinátora sa teda presunuli do režimu osobitného predpisu o civilnom letectve.
 
@@ -348,7 +348,7 @@ Ku dňu, ku ktorému sa vzťahuje komentované znenie, lehota na zosúladenie u�
 
 **Výklad:**
 
-Prechodné ustanovenie k úpravám účinným od **15. júla 2026** zachováva živnostenské oprávnenia vydané podľa predpisov účinných do 14. júla 2026 na rozsiahly okruh činností v oblasti **verejného zdravotníctva a súvisiacich oblastí**:
+Ustanovenie nadväzujúce na úpravy účinné od **15. júla 2026** zachováva živnostenské oprávnenia vydané podľa predpisov účinných do 14. júla 2026 na rozsiahly okruh činností v oblasti **verejného zdravotníctva a súvisiacich oblastí**:
 
 - kvalitatívne a kvantitatívne zisťovanie faktorov životného a pracovného prostredia na účely posudzovania vplyvu na zdravie,
 - hodnotenie vplyvov na verejné zdravie a hodnotenie zdravotných rizík zo životného prostredia,
